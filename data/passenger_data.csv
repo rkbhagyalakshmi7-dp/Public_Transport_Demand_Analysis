@@ -1,0 +1,17 @@
+date,route,hour,day,temperature,rainfall,passengers
+2026-01-01,Route A,7,Thursday,25,2,120
+2026-01-01,Route A,8,Thursday,26,1,180
+2026-01-01,Route A,9,Thursday,27,0,150
+2026-01-01,Route A,10,Thursday,28,0,90
+2026-01-01,Route B,7,Thursday,25,2,100
+2026-01-01,Route B,8,Thursday,26,1,160
+2026-01-01,Route B,9,Thursday,27,0,130
+2026-01-01,Route B,10,Thursday,28,0,80
+2026-01-02,Route A,7,Friday,25,3,140
+2026-01-02,Route A,8,Friday,26,2,190
+2026-01-02,Route A,9,Friday,27,1,160
+2026-01-02,Route A,10,Friday,28,0,100
+2026-01-02,Route B,7,Friday,25,3,110
+2026-01-02,Route B,8,Friday,26,2,170
+2026-01-02,Route B,9,Friday,27,1,140
+2026-01-02,Route B,10,Friday,28,0,90
